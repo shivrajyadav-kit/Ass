@@ -1,0 +1,189 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #0e0e10;
+  color: #fff;
+  min-height: 100vh;
+}
+.main-container {
+  display: flex;
+  min-height: 100vh;
+}
+.sales-teamcontainer {
+  width: 50%;
+  background: #01010101;
+  padding: 60px;
+  background: linear-gradient(180deg, #0e0e10 0%, #151518 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.sales-teamcontainer h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.sales-teamcontainer h1 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+.sales-teamcontainer p {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+.sales-teamcontainer p img {
+  width: 20px;
+}
+
+.image-logo {
+  margin-top: 40px;
+}
+.image-logo p {
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+.image-logo img {
+  height: 48px;
+  margin-right: 20px;
+}
+.reviews {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+.checked {
+  color: #ffd166;
+}
+.sales-form-container {
+  width: 50%;
+  background: #ffffff;
+  color: #000;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.sales-form-container h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.sales-form-container p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+label {
+  font-size: 14px;
+  color: #333;
+}
+
+input {
+  padding: 13px 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 15px;
+}
+.next-btn {
+  margin-top: 30px;
+  padding: 15px;
+  width: 100px;
+  border-radius: 999px;
+  border: none;
+  background: #474444;
+  color: #fff;
+  font-weight: 900;
+  cursor: pointer;
+}
+.next-btn:hover {
+  opacity: 0.85;
+}
+
+.value-privacy {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 420px;
+  background: #fff;
+  color: #000;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.value-privacy h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.value-privacy h2 img {
+  width: 24px;
+  position: fixed;
+  right: 60px;
+}
+.value-privacy p {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.privacy-btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.privacy-btn1 button,
+.privacy-btn2 button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #f5f5f5;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+.privacy-btn2 button {
+  background: #000;
+  color: #fff;
+  border: none;
+}
+.privacy-btn1 {
+  display: flex;
+  gap: 10px;
+}
+.progress {
+  display: flex;
+  position: fixed;
+  right: 200px;
+  bottom: 300px;
+  gap: 8px;
+  width: 200px;
+  margin-left: 2px;
+}
+
+.step {
+  flex: 1;
+  display: flex;
+  height: 4px;
+  background-color: #ddd;
+  border-radius: 4px;
+}
+
+.step.active {
+  background-color: #000;
+}
